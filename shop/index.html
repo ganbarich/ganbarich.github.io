@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>影片裡的商品｜Ganbarich 生活好物</title>
+<meta name="description" content="Ganbarich 生活好物 短影片裡介紹的商品，依影片編號找。">
+<style>
+  :root { --red: #c0392b; --line: #eee; --sub: #777; }
+  * { box-sizing: border-box; }
+  body { font-family: system-ui, "Microsoft JhengHei", sans-serif; max-width: 720px;
+         margin: 0 auto; padding: 20px 16px 48px; line-height: 1.6; color: #222; }
+  h1 { font-size: 22px; margin: 4px 0 2px; }
+  .sub { color: var(--sub); margin: 0 0 12px; font-size: 14px; }
+  .note { background: #fdf2f0; border-radius: 10px; padding: 10px 12px; font-size: 13px;
+          color: #6b2a22; margin: 0 0 14px; }
+  .find { display: flex; gap: 8px; margin: 0 0 16px; }
+  .find input { flex: 1; font-size: 18px; padding: 10px 12px; border: 1px solid #ccc;
+                border-radius: 10px; min-width: 0; }
+  .find button { font-size: 16px; padding: 0 18px; border: 0; border-radius: 10px;
+                 background: #222; color: #fff; }
+  ul { list-style: none; margin: 0; padding: 0; }
+  .card { display: flex; gap: 12px; padding: 12px 0; border-bottom: 1px solid var(--line); }
+  .card.hit { background: #fff8e1; border-radius: 10px; padding: 12px 8px; }
+  .thumb img { width: 120px; height: 90px; object-fit: cover; border-radius: 8px;
+               background: #f3f3f3; display: block; }
+  .info { flex: 1; min-width: 0; }
+  .no { margin: 0; font-weight: 700; font-size: 18px; }
+  .date { font-weight: 400; font-size: 12px; color: var(--sub); margin-left: 8px; }
+  .name { margin: 2px 0 8px; font-size: 15px; overflow-wrap: anywhere; }
+  .buy { display: inline-block; background: var(--red); color: #fff; text-decoration: none;
+         padding: 8px 16px; border-radius: 999px; font-size: 15px; font-weight: 600; }
+  .empty { color: var(--sub); padding: 24px 0; }
+  .miss { color: var(--red); font-size: 14px; margin: -8px 0 12px; display: none; }
+  footer { margin-top: 32px; font-size: 13px; color: #888; }
+  footer a { color: var(--red); }
+</style>
+</head>
+<body>
+<h1>影片裡的商品</h1>
+<p class="sub">Ganbarich 生活好物・最新的在最上面</p>
+<p class="note">這頁的購買按鈕是分潤連結：透過它購買，我們會獲得少量分潤，你付的價格不會因此增加。</p>
+<form class="find" onsubmit="return go()">
+  <input id="q" inputmode="numeric" placeholder="輸入影片裡的編號，例如 12" aria-label="商品編號">
+  <button>找</button>
+</form>
+<p class="miss" id="miss">找不到這個編號，請確認影片裡的數字。</p>
+<ul id="list">
+<li class="card" id="n2" data-no="2">
+  <a class="thumb" href="https://www.youtube.com/shorts/NDHCZum-ibI" rel="noopener" aria-label="看 #2 的影片">
+    <img src="https://i.ytimg.com/vi/NDHCZum-ibI/hqdefault.jpg" alt="" loading="lazy" width="120" height="90">
+  </a>
+  <div class="info">
+    <p class="no">#2<span class="date">12/02</span></p>
+    <p class="name">側開秒穿 一件式雨衣</p>
+    <a class="buy" href="https://shopee.tw/universal-link/product/785372470/20781824644?gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMaBRvcqdZwgRklGTWoHoxFGhRfNAexxPkhN1n8rcCO5qFEud_-aY2hsGdfUnqCpX0P0Z7lpJy6IP6_Ew8qmNpcGhlcnRleHTEgAAAAAwv3DTbJxGQ914RR_rdPjZQ_ajeScawewjeqrarfkfTmFhG3E7UDPlzC9_SyzzFS_sc5Uv2eH6H_t5EJgUP65P-G-8o54JrTrh6C57LrZBlirqWDZqF2fqmYlOTGOXtb8gppHYWhUfERBkEFI-cc715qT0j1CEjbFTp9Ycx&amp;utm_campaign=-&amp;utm_content=----&amp;utm_medium=affiliates&amp;utm_source=an_16354180021" rel="sponsored noopener">去蝦皮看看</a>
+  </div>
+</li>
+<li class="card" id="n1" data-no="1">
+  <a class="thumb" href="https://www.youtube.com/shorts/KfCl18H3sSA" rel="noopener" aria-label="看 #1 的影片">
+    <img src="https://i.ytimg.com/vi/KfCl18H3sSA/hqdefault.jpg" alt="" loading="lazy" width="120" height="90">
+  </a>
+  <div class="info">
+    <p class="no">#1<span class="date">12/02</span></p>
+    <p class="name">磁吸收納數据綫 PD快充</p>
+    <a class="buy" href="https://shopee.tw/universal-link/product/1198067747/24484425177?gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMaBRvcqdZwgRklGTWoHoxFGhRfNAexxPkhN1n8rcCO5qFEud_-aY2hsGdfUnqCpX0P0Z7lpJy6IP6_Ew8qmNpcGhlcnRleHTEggAAAAwQgL0IcOb4SnlDFC9WKolQaEB3V2-w5RCsMtY5bZ8YRASJyFHKFOweQ4fr4E9jpY88eIXMxgGlt-YKWIRd1b2HrKqwO4Etcc_uwg2CEwx_kf0T3q0XT7fB6iJXcXf7rc2E5TeCHLI4X2Gq5pjw914xdo1JgctVrBkr1QqT_u0&amp;utm_campaign=-&amp;utm_content=----&amp;utm_medium=affiliates&amp;utm_source=an_16354180021" rel="sponsored noopener">去蝦皮看看</a>
+  </div>
+</li>
+</ul>
+<footer><a href="https://www.youtube.com/@ganbarich_tw">回 YouTube 頻道</a> ・ <a href="../">關於我們</a> ・ <a href="../privacy.html">隱私權政策</a></footer>
+<script>
+function go() {
+  var n = (document.getElementById('q').value || '').replace(/[^0-9]/g, '').replace(/^0+/, '');
+  var miss = document.getElementById('miss');
+  document.querySelectorAll('.card.hit').forEach(function (c) { c.classList.remove('hit'); });
+  var card = n && document.getElementById('n' + n);
+  miss.style.display = card ? 'none' : 'block';
+  if (card) { card.classList.add('hit'); card.scrollIntoView({behavior: 'smooth', block: 'center'}); }
+  return false;
+}
+if (location.hash && /^#\d+$/.test(location.hash)) {
+  document.getElementById('q').value = location.hash.slice(1); go();
+}
+</script>
+</body>
+</html>
